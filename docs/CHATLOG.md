@@ -4,6 +4,9 @@ Registro delle sessioni di lavoro: cosa è stato **aggiunto**, **modificato** e 
 
 ---
 
+## Routine automatica (2026-12-28)
+- 2026-12-28 08:05 – pubblicati 2 articoli dopo ricerca sulle notizie delle ultime 24-48 ore (scartati per sovrapposizione con temi già coperti nei giorni precedenti senza fatti nuovi: la campagna di finte convocazioni Polizia Postale/Europol del 16/12, già coperta il 17/12, e l'aggiornamento Chrome di 236 falle del 15/12, già coperto il 18/12): "SIM ed eSIM, l'AGCOM aggiorna le regole contro il sim swap" (delibera 69/26/CIR del 15/12/2026, verificata con lettura diretta su [Smartworld](https://www.smartworld.it/news/agcom-esim-cambio-telefono-delibera-sim-swap.html) e riscontro su Techprincess e Segugio: distinzione tra passaggio a eSIM, trattato come cambio SIM, e trasferimento di una eSIM già attiva su un nuovo telefono, non considerato cambio SIM se il vecchio dispositivo resta disponibile; ammessa identificazione con SPID/CIE/CNS; nessuna data di entrata in vigore indicata nel testo) e "Chrome, un altro aggiornamento critico corregge una falla nella gestione dei file" (patch del 17/12/2026 per la vulnerabilità critica CVE-2026-155242, use-after-free nel componente FileAPI, distinta dall'aggiornamento più ampio del 15/12 già coperto in precedenza, verificata con lettura diretta su [eSecurity Planet](https://www.esecurityplanet.com/threats/news-chrome-security-update-december-17-2026/) e riscontro sulle schede tecniche pubbliche della CVE: nessuno sfruttamento noto in attacchi reali, build corrette 159.0.8154.112/.113).
+
 ## Sessione 2026-09-24 – Da vetrina a sito pubblicabile
 
 ### Richiesta
